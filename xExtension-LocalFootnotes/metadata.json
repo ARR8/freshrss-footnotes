@@ -1,0 +1,8 @@
+{
+  "name": "Local Footnotes",
+  "author": "OpenAI",
+  "description": "Keep same-article links, including named anchors and footnotes, in the FreshRSS web reader.",
+  "version": "1.2.0",
+  "entrypoint": "LocalFootnotes",
+  "type": "user"
+}
